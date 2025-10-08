@@ -1,0 +1,10 @@
+dict = {
+    "GG":"Cuando alguien gana en algun videojuego",
+    "POSER":"Es una persona que finge una identidad o pertenencia a un grupo social "
+}
+word = input("Escribe una palabra que no entiendas(¡Con mayusculas por favor)")
+
+if word in dict.keys():
+    print(dict[word])
+else:
+    print("La agregaremos en la 2da parte del diccionario")
